@@ -5,3 +5,4 @@
 ### Relación de ficheros del repositorio:
 1. **Practica_WS.py**: Código en Python de la práctica de Web Scraping.  
 1. **FindMyCar.csv**: Fichero en formato csv que contiene el dataset resultante de la ejecución del fichero Practica_WS.py.
+1. **Practica_WS.pdf**: Documento con las respuestas.
