@@ -7,4 +7,5 @@
 1. **Practica_WS_selenium.py**: Código en Python utilizando Selenium.  
 1. **FindMyCar.csv**: Fichero en formato csv que contiene el dataset resultante de la ejecución del fichero Practica_WS.py.
 1. **Prac1_Respuestas.pdf**: Documento con las respuestas.
-1. **analisis_findmycar.Rmd**: Análisis con R-Studio del dataset
+1. **analisis_findmycar.Rmd**: Código R-Studio del dataset
+1. **analisis_findmycar.html**: Análisis con R-Studio del dataset
